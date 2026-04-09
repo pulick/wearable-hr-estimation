@@ -1,6 +1,12 @@
 data/raw/
 __pycache__/
 *.ipynb_checkpoints
+*.py[cod]
+*$py.class
 *.pkl
-.env
 *.csv
+
+# Virtual Environment
+venv/
+ENV/
+env/
