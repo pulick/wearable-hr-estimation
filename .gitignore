@@ -1,0 +1,6 @@
+data/raw/
+__pycache__/
+*.ipynb_checkpoints
+*.pkl
+.env
+*.csv
