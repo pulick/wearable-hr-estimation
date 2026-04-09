@@ -1,12 +1,17 @@
+# data
 data/raw/
-__pycache__/
-*.ipynb_checkpoints
-*.py[cod]
-*$py.class
-*.pkl
-*.csv
+data/processed/
 
-# Virtual Environment
+# models
+models/
+
+# environment
 venv/
-ENV/
-env/
+
+# python
+__pycache__/
+*.pkl
+*.npy
+
+# notebooks
+.ipynb_checkpoints
